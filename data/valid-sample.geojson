@@ -1,0 +1,33 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lane-1",
+        "next_id": "lane-2"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-73.9900, 40.7300],
+          [-73.9895, 40.7305]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lane-2",
+        "terminal": true
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-73.9895, 40.7305],
+          [-73.9890, 40.7310]
+        ]
+      }
+    }
+  ]
+}
